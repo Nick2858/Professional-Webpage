@@ -3,7 +3,7 @@
     "id":1,        
     "jobtitle":"Hardware Vision Intern",
     "company": "Martinrea",
-    "date": "May 2025 - Aug 2025",
+    "date": "Sept 2025 - Present",
     "description": "This role focused on developing and deploying computer vision systems for automated quality inspection in automotive manufacturing lines. I contributed across the entire development pipeline, from designing vision panels and collecting data to training models, configuring lighting, developing user interfaces, and installing and validating hardware on-site. This work sits at the intersection of computer vision, mechatronics, and manufacturing engineering to improve reliability and efficiency in industrial automation.",
     "image": "./experiencePics/Martinrea.jpg",
     "skills": ["Linux", "Python", "Imaging", "Computer Vision", "Model Training", "SolidWorks", "3D Printing","Office Suite", "Public Speaking"]
@@ -29,7 +29,7 @@
     "id":2,
     "jobtitle":"UTAT AEAC Airframe Member",
     "company": "University of Toronto Aerospace Team",
-    "date": "Jan 2024 - Present",
+    "date": "Jan 2024 - May 2025",
     "description": "Engaged in the design, fabrication, and testing of airframe components, including the shell, wings, and motor mount for drone in the Aerial Evolution Association of Canada UAS competition. Facilitated manufacturing of components using various techniques including 3D printing, carbon fiber, fiberglass, and epoxy resin to optimize weight and structural integrity.",
     "image": "./experiencePics/UTAT.png",
     "skills": ["SolidWorks", "Manufacturing", "Rapid Prototyping", "Teamwork"]
