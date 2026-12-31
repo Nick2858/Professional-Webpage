@@ -1,9 +1,17 @@
 [
     {
     "id":1,        
+    "jobtitle":"Undergraduate Researcher",
+    "company": "Bazylak Group",
+    "date": "Sept 2026 - Dec 2026",
+    "description": "This research focused on studying the effects of humitidy and current density on water accumulation in PEM fuel cells. I ran image processing flow on over 20 fuel cell X-Ray images, extracting water accumulation data and correlating it with humidity and current density conditions. This work contributes to the optimization of fuel cell performance and durability.",
+    "image": "./experiencePics/UofT.jpg",
+    "skills": ["Python", "Office Suite", "Image Processing", "Data Analysis"]
+    },{
+    "id":1,        
     "jobtitle":"Hardware Vision Intern",
     "company": "Martinrea",
-    "date": "Sept 2025 - Present",
+    "date": "Sept 2025 - Aug 2026",
     "description": "This role focused on developing and deploying computer vision systems for automated quality inspection in automotive manufacturing lines. I contributed across the entire development pipeline, from designing vision panels and collecting data to training models, configuring lighting, developing user interfaces, and installing and validating hardware on-site. This work sits at the intersection of computer vision, mechatronics, and manufacturing engineering to improve reliability and efficiency in industrial automation.",
     "image": "./experiencePics/Martinrea.jpg",
     "skills": ["Linux", "Python", "Imaging", "Computer Vision", "Model Training", "SolidWorks", "3D Printing","Office Suite", "Public Speaking"]
