@@ -2,6 +2,31 @@
     {
     "id":1,        
     "jobtitle":"Undergraduate Researcher",
+    "company": "Bazylak Group",
+    "date": "Sept 2026 - Dec 2026",
+    "description": "This research focused on studying the effects of humitidy and current density on water accumulation in PEM fuel cells. I ran image processing flow on over 20 fuel cell X-Ray images, extracting water accumulation data and correlating it with humidity and current density conditions. This work contributes to the optimization of fuel cell performance and durability.",
+    "image": "./experiencePics/UofT.jpg",
+    "skills": ["Python", "Office Suite", "Image Processing", "Data Analysis"]
+    },{
+    "id":1,        
+    "jobtitle":"Hardware Vision Intern",
+    "company": "Martinrea",
+    "date": "Sept 2025 - Aug 2026",
+    "description": "This role focused on developing and deploying computer vision systems for automated quality inspection in automotive manufacturing lines. I contributed across the entire development pipeline, from designing vision panels and collecting data to training models, configuring lighting, developing user interfaces, and installing and validating hardware on-site. This work sits at the intersection of computer vision, mechatronics, and manufacturing engineering to improve reliability and efficiency in industrial automation.",
+    "image": "./experiencePics/Martinrea.jpg",
+    "skills": ["Linux", "Python", "Imaging", "Computer Vision", "Model Training", "SolidWorks", "3D Printing","Office Suite", "Public Speaking"]
+    },
+    {
+    "id":1,        
+    "jobtitle":"Undergraduate Researcher",
+    "company": "Mechatronics and Microsystems Design Laboratory",
+    "date": "May 2025 - Aug 2025",
+    "description": "This research focused on developing lead-free piezoelectric nanogenerators (PENG) with greater piezoelectric coefficients for more efficient energy harvesting. We planned to achieve this by doping and growing Zinc Oxide NanoWires in our lab to improve their piezoelectric properties. This field of research intersects materials science, mechatronics, and chemistry to drive innovations in sustainable energy solutions.",
+    "image": "./experiencePics/UofT.jpg",
+    "skills": ["Piezoelectric Materials", "Python", "Soldering", "Measurement & Handling", "Operating Lab Equipment","Office Suite", "Public Speaking"]
+    },{
+    "id":1,        
+    "jobtitle":"Undergraduate Researcher",
     "company": "Bazylak Group and Latner Thoracic Research Laboratories",
     "date": "May 2024 - Aug 2024",
     "description": "Optimized a MATLAB pipeline for extracting lung vasculature and airway geometry, achieving a 47% reduction in processing time using memory allocation techniques and MATLAB Profiler tools. Developed mouse lung airway imaging methods producing micro-CT scans with over 1,000 airway branches (~30 generations) and constructed simplified airway geometries for CFD analysis using the Branch Builder tool.",
@@ -12,7 +37,7 @@
     "id":2,
     "jobtitle":"UTAT AEAC Airframe Member",
     "company": "University of Toronto Aerospace Team",
-    "date": "Jan 2024 - Present",
+    "date": "Jan 2024 - May 2025",
     "description": "Engaged in the design, fabrication, and testing of airframe components, including the shell, wings, and motor mount for drone in the Aerial Evolution Association of Canada UAS competition. Facilitated manufacturing of components using various techniques including 3D printing, carbon fiber, fiberglass, and epoxy resin to optimize weight and structural integrity.",
     "image": "./experiencePics/UTAT.png",
     "skills": ["SolidWorks", "Manufacturing", "Rapid Prototyping", "Teamwork"]
